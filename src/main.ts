@@ -7,7 +7,7 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <main class="shell">
     <section class="panel">
       <p class="eyebrow">Vertics Deploy smoke test</p>
-      <h1>Vite app is ready</h1>
+      <h1>Vite app redeploy check</h1>
       <p class="lede">
         This repository has the root package.json and Vite config needed for
         a clean platform deployment test.
@@ -33,4 +33,3 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
     </section>
   </main>
 `;
-
